@@ -48,4 +48,4 @@ Files other than the Customisation files are updated upstream in [dataset-site-g
   git push
   ```
 
-1. Go back to generator.html and regenerate your index.html and metadata.json (in case additional fields have been added) as per the Getting Started Guide, replacing these using the GitHub interface or locally.
+1. Go back to generator.html on your GitHub Pages site and regenerate your index.html and metadata.json (in case additional fields have been added) as per the Getting Started Guide, replacing these using the GitHub interface or locally.
