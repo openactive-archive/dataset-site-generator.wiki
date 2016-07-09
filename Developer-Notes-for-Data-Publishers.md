@@ -18,7 +18,7 @@ If you spot anything that needs to be fixed or made more configurable, please fo
 
 Any customisation made outside of these files and not pull-requested back upstream will need to be maintained by you.
 
-## Updating your main fork
+## Updating your fork
 
 Files other than the Customisation files are updated upstream in [dataset-site-generator](https://github.com/openactive/dataset-site-generator/). To update your organisation's fork to the latest version, complete the following steps: 
 
