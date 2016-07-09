@@ -1,6 +1,8 @@
 ## Technical TLDR of Getting Started Guide
 
-1. This repo is forked by data publishing organisations, renamed to the same name as the repository to activate GitHub Pages, the DELETEME file is deleted to force GitHub Pages to update it's hosted files, then `{github-pages-url}/generator.html` is opened in a browser.
+1. This repo is forked by data publishing organisations, renamed to the same name as the repository to activate GitHub Pages.
+1. The DELETEME file is deleted to force GitHub Pages to update it's hosted files
+1. `{github-pages-url}/generator.html` is opened in a browser.
 1. The generator initialises using the state from `metadata.json`, then generates `index.html` and `metadata.json` from the contents of the fields on the generator form and `template.html`.
 1. The user copies the generated `index.html` and `metadata.json` and uses the GitHub interface to update these files in the fork.
 1. The user then uses the GitHub interface to update the bg.jpg (background image) and logo.png (logo) in `images/*`
