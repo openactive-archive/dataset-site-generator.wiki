@@ -12,3 +12,4 @@ This guide takes you through the steps to create a new GitHub account
 4. If you are following this guide in order to create your own license page, tick “Help me set up an organization next”, and then on the following page enter your e-mail address again along with the name you want to use for your organisation (e.g. “britishcycling”).
 
 
+For a version of this guide with screenshots included, [look at this document](https://docs.google.com/document/d/1pM8fse2x_grSulLPzQ2J5S_iTZH2LrnWcmEA0J0xTgI/edit#).
