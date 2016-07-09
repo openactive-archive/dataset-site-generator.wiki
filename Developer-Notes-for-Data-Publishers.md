@@ -1,3 +1,10 @@
+## Technical TLDR of Getting Started Guide
+
+1. This repo is forked by data publishing organisations, renamed to the same name as the repository to activate GitHub Pages, then `{github-pages-url}/generator.html` is opened in a browser.
+1. The generator initialises using the state from `metadata.json`, then generates `index.html` and `metadata.json` from the contents of the fields on the generator form and `template.html`.
+1. The user copies the generated `index.html` and `metadata.json` and uses the GitHub interface to update these files in the fork.
+1. The user then uses the GitHub interface to update the bg.jpg (background image) and logo.png (logo) in `images/*`
+
 ## Customisation
 
 **Customisation files: `index.html, metadata.json, and images/*`**
@@ -18,17 +25,17 @@ Files other than the Customisation files are updated upstream in [dataset-site-g
   cd britishcycling-oa.github.io
   ```
 
-2. Add this upstream remote [dataset-site-generator](https://github.com/openactive/dataset-site-generator/
+1. Add this upstream remote [dataset-site-generator](https://github.com/openactive/dataset-site-generator/
   ```
   git remote add upstream git@github.com:openactive/dataset-site-generator.git
   ```
 
-3. Fetch from upstream
+1. Fetch from upstream
   ```
   git fetch upstream
   ```
 
-4. Pull from upstream into your local master, and deal with any merge conflicts (hopefully none if the above customisation has been respected).
+1. Pull from upstream into your local master, and deal with any merge conflicts (hopefully none if the above customisation has been respected).
   ```
   git pull upstream master
   ```
