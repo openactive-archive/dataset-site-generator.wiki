@@ -4,7 +4,7 @@
 
 Changes to customisation files should be made inside the main forked repo for your organisation, using generator.html as an aid (generator.html can be accessed at your current GitHub Pages URL).
 
-If you spot anything that needs to be fixed or made more configurable, please fork this repo [dataset-site-generator](https://github.com/openactive/dataset-site-generator/) separately and create a pull request for that.
+If you spot anything that needs to be fixed or made more configurable, please fork this repo ([dataset-site-generator](https://github.com/openactive/dataset-site-generator/)) separately and create a pull request for that.
 
 Any customisation made outside of these files will need to be maintained by you.
 
