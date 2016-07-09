@@ -28,7 +28,7 @@ Files other than the Customisation files are updated upstream in [dataset-site-g
   cd britishcycling-oa.github.io
   ```
 
-1. Add this upstream remote [dataset-site-generator](https://github.com/openactive/dataset-site-generator/
+1. Add this upstream remote [dataset-site-generator](https://github.com/openactive/dataset-site-generator/)
   ```
   git remote add upstream git@github.com:openactive/dataset-site-generator.git
   ```
