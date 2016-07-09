@@ -42,3 +42,8 @@ Files other than the Customisation files are updated upstream in [dataset-site-g
   ```
   git pull upstream master
   ```
+
+1. Push the changes back to the fork
+  ```
+  git push
+  ```
