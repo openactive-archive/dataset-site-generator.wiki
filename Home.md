@@ -30,18 +30,18 @@ GitHub is a place where the open source community can collaborate.
 A further explanation of GitHub terms to make this easier:
 - *Repository*: A repository in GitHub is the name for a collection of Code, Issues, and a Wiki. The page you are looking at right now is inside a repository (this repository is called "dataset-site-generator", see the "openactive / dataset-site-generator" title at the top of the page).
 - *Organisation*: This repository is called "dataset-site-generator", and it exists inside the organisation "openactive", see the "openactive / dataset-site-generator" title at the top of the page.
-- *Wiki*: You are currently looking at the Wiki inside this repository (see the "Wiki" tab at the top of the page). This wiki is a collection of pages which can be easily edited
+- *Wiki*: You are currently looking at the Wiki inside this repository (see the "Wiki" tab at the top of the page). This wiki is a collection of pages which can be easily edited. Some wikis are unrestricted (like this one), so they can be edited by anyone (and all existing editors are notified of changes), others are restricted to be editable only by people who have been granted access.
 - *Code*: The code tab at the top of the page will show you the code in this repository, which can be edited.
 - *Issues*: The issues tab at the top of the page is a place people can leave comments about the repository.
 - *Fork*: Means to "copy", as in copy-and-paste a repository. A "fork" is a "copy" of a repository, and the forked repository always links back to the original.
 
 ## This all sounds great! How do I make a Dataset Site? What do I need to create?
 
-1. A Dataset Site Repository, which is "forked" (copied) from this repository.
+1. A repository containing a Dataset Site, which can be "forked" (copied) from this repository.
   - Follow the guide [in this document](https://docs.google.com/document/d/1pM8fse2x_grSulLPzQ2J5S_iTZH2LrnWcmEA0J0xTgI/edit#heading=h.kx2h64exry6f) (from the heading "Creating a Dataset Site"), which includes screenshots. If you don't already have a GitHub account, simply start from the beginning of the document.
 
 2. A Mailchimp mailing list
   - This allows dataset users to be kept up-to-date with changes. Follow the guide [in this document](https://docs.google.com/document/d/1PTFULxYIUmiyZSnzaXcai2DbjIhHDFDU_WIjtTBCFkM/edit#heading=h.b2971ylun8i4) to create one of these.
 
-3. A Documentation Repository, which can be created new, following the examples of [others](https://github.com/britishcycling-oa/opendata).
+3. A repository containing Documentation, which can be created new, following the examples of [others](https://github.com/britishcycling-oa/opendata).
   - This providers dataset users with details of data format, spec and fields, as well as allowing them to comment and raise issues. Follow the guide [in this document](https://docs.google.com/document/d/1BPrxv1OAisFuTkschHDzvSPYWTZLMqTYjmcpcWZCVKE/edit#) to create one of these.
