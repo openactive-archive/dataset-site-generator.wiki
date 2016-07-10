@@ -6,7 +6,7 @@ Take a look at examples from [British Cycling](https://britishcycling-oa.github.
 
 ## What's a Dataset Site for?
 
-The purpose of a dataset site is to provide:
+The purpose of a Dataset Site is to provide:
 
 - A web page that can be referenced when discussing the dataset.
 - A human and machine readable license associated with the data (the Dataset Page contains invisible code which allows its details to be read automatically).
