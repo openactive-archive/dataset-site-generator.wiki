@@ -2,7 +2,7 @@ This page provides an overview of the purpose and use of a Dataset Site. It's ai
 
 ## Why do I need a Dataset Site?
 
-If you are publishing open data for anyone to freely access, use and share, you must create a webpage that describes the data you are publishing along with the relevant licensing information and documentation. You must also specify how dataset users (innovators who want to build on top of/use your data) should attribute your data. This a Dataset Site.
+To publish open data for anyone to freely access, use and share, you must create a webpage that describes the data you are publishing. You must include relevant licensing information and documentation. You must also specify how dataset users (innovators who want to build on top of/use your data) should attribute your data. This a Dataset Site.
 
 If you are publishing data using the Openactive specifications, you need a Dataset Site.
 
