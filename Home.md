@@ -47,4 +47,4 @@ A further explanation of GitHub terms to make this easier:
   - This allows dataset users to be kept up-to-date with changes. Follow the guide [in this document](https://docs.google.com/document/d/1PTFULxYIUmiyZSnzaXcai2DbjIhHDFDU_WIjtTBCFkM/edit#heading=h.b2971ylun8i4) to create one of these.
 
 1. A repository containing Documentation, which can be created new, following the examples of [others](https://github.com/britishcycling-oa/opendata).
-  - This providers dataset users with details of data format, spec and fields, as well as allowing them to comment and raise issues. Follow the guide [in this document](https://docs.google.com/document/d/1BPrxv1OAisFuTkschHDzvSPYWTZLMqTYjmcpcWZCVKE/edit#) to create one of these.
+  - This provides dataset users with details of data format, spec and fields, as well as allowing them to comment and raise issues. Follow the guide [in this document](https://docs.google.com/document/d/1BPrxv1OAisFuTkschHDzvSPYWTZLMqTYjmcpcWZCVKE/edit#) to create one of these.
