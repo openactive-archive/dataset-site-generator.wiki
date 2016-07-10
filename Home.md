@@ -23,9 +23,18 @@ The Dataset Site Generator allows the above criteria to be simply fulfilled usin
 
 Not at all, there are no risks associated with just having a go using the guides in the next section. If it all goes wrong you can just delete the repositories you've created and start again.
 
-## What are the main components of a Dataset Site? What do I need to do to create them?
+## I am non-techy. What is GitHub?
 
-1. A Dataset Site, which is "forked" (copied) from this repository.
+A further explanation of GitHub erms to make this easier:
+- *Repository*: A repository in GitHub is the name for a collection of Code, Issues, and a Wiki. The page you are looking at right now is inside a repository (this repository is called "dataset-site-generator", see the "openactive / dataset-site-generator" title at the top of the page).
+- *Organisation*: This repository is called "dataset-site-generator", and it exists inside the organisation "openactive", see the "openactive / dataset-site-generator" title at the top of the page.
+- *Wiki*: You are currently looking at the Wiki inside this repository (see the "Wiki" tab at the top of the page). This wiki is a collection of pages which can be easily edited
+- *Code*: The code tab at the top of the page will show you the code in this repository, which can be edited.
+- *Issues*: The issues tab at the top of the page is a place people can leave comments about the repository.
+
+## This all sounds great! How do I make a Dataset Site? What do I need to create?
+
+1. A Dataset Site Repository, which is "forked" (copied) from this repository.
   - Follow the guide [in this document](https://docs.google.com/document/d/1pM8fse2x_grSulLPzQ2J5S_iTZH2LrnWcmEA0J0xTgI/edit#heading=h.kx2h64exry6f) (from the heading "Creating a Dataset Site"), which includes screenshots. If you don't already have a GitHub account, simply start from the beginning of the document.
 
 2. A Mailchimp mailing list
