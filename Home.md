@@ -13,7 +13,7 @@ The purpose of a Dataset Site is to provide:
 - An accessible "single point of truth" that explains where the data can be found.
 - Details ("documentation") and historical record ("changelog") relating to the format of the data, including the specifications it follows, and the data fields it contains.
 - A place where the community can contribute with comments, and raise issues.
-- A mailing list where the data users can subscribe to get updates about changes to the data format, spec and fields.
+- A mailing list to which the data users can subscribe to get updates about changes to the data format, spec and fields.
 
 ## What is the Dataset Site Generator?
 
@@ -21,16 +21,16 @@ The Dataset Site Generator allows the above criteria to be simply fulfilled usin
 
 ## Do I need to be really techy to do this?
 
-Not at all, there are no risks associated with just having a go using the guides in the next section. If it all goes wrong you can just delete the repositories you've created and start again.
+Not at all. There are no risks associated with just having a go at using the guides in the next section. If it all goes wrong, you can just delete the repositories (defined in the next section) you've created and start again.
 
 ## I am non-techy. What is GitHub?
 
 GitHub is a place where the open source community can collaborate.
 
 A further explanation of GitHub terms to make this easier:
-- *Repository*: A repository in GitHub is the name for a collection of Code, Issues, and a Wiki. The page you are looking at right now is inside a repository (this repository is called "dataset-site-generator", see the "openactive / dataset-site-generator" title at the top of the page).
-- *Organisation*: This repository is called "dataset-site-generator", and it exists inside the organisation "openactive", see the "openactive / dataset-site-generator" title at the top of the page.
-- *Wiki*: You are currently looking at the Wiki inside this repository (see the "Wiki" tab at the top of the page). A wiki is a collection of pages which can be easily edited. Some wikis are unrestricted (like this one), so they can be edited by anyone on GitHub (and all existing editors are notified of changes), others are restricted to be editable only by GitHub users who have been granted access.
+- *Repository*: A repository in GitHub is the name for a collection of Code, Issues, and a Wiki. The page you are looking at right now is inside a repository (this repository is called "dataset-site-generator". See the "openactive / dataset-site-generator" title at the top of the page).
+- *Organisation*: This repository is called "dataset-site-generator", and it exists inside the organisation "openactive". See the "openactive / dataset-site-generator" title at the top of the page.
+- *Wiki*: You are currently looking at the Wiki inside this repository (see the "Wiki" tab at the top of the page). A wiki is a collection of pages that can be easily edited. Some wikis are unrestricted (like this one), so they can be edited by anyone on GitHub (and all existing editors are notified of changes). Others are restricted to be editable only by GitHub users who have been granted access.
 - *Code*: The code tab at the top of the page will show you the code in this repository, which can be edited.
 - *Issues*: The issues tab at the top of the page is a place people can leave comments about the repository.
 - *Fork*: Means to "copy", as in copy-and-paste a repository. A "fork" is a "copy" of a repository, and the forked repository always links back to the original. You can "fork" this repository to make your own Dataset Site by following one of the guides below.
@@ -40,7 +40,7 @@ A further explanation of GitHub terms to make this easier:
 1. A GitHub account and GitHub organisation for you and your organisation, respectively.
   - If you don't already have these, follow the guide [in this document](https://docs.google.com/document/d/1pM8fse2x_grSulLPzQ2J5S_iTZH2LrnWcmEA0J0xTgI/edit). 
 
-1. A repository containing a Dataset Site, which can be "forked" (copied) from this repository.
+1. A repository, containing a Dataset Site, which can be "forked" (copied) from this repository.
   - Follow the guide [in this document](https://docs.google.com/a/imin.co/document/d/1L6_YIQfQJjlmS1uXDDWGRW-EkdcBZRnxpeXLMqfDxVc).
 
 1. A Mailchimp mailing list
