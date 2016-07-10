@@ -20,6 +20,7 @@ The purpose of a Dataset Site is to provide:
 
 - A web page that can be referenced when discussing the dataset.
 - A human and machine readable license associated with the data (the Dataset Page contains invisible metadata which allows its details to be read automatically).
+- A human and machine readable rights statement to specify how dataset users (innovators who want to build on top of/use your data) should attribute your data.
 - An accessible "single point of truth" that explains where the data can be found.
 - Details ("documentation") and historical record ("changelog") relating to the format of the data, including the specifications it follows, and the data fields it contains.
 - A place where the community can contribute with comments, and raise issues.
