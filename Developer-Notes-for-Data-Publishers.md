@@ -1,4 +1,4 @@
-## Technical TLDR of "Creating a Dataset" Guide
+## Technical TLDR of "Creating a Dataset Site" Guide
 
 1. This repo is forked by the user in the data publishing organisation
 1. The user renames the forked repo to the same name as the repository to activate GitHub Pages.
