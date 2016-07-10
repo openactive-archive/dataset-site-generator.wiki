@@ -1,5 +1,9 @@
 This page provides an overview of the purpose and use of a Dataset Site. It's aim is to help anyone in an organisation create a Dataset Site for their data (not just the developers).
 
+## What is the Dataset Site Generator?
+
+The Dataset Site Generator allows providers to create a subsite that contains license info and other metadata. A dataset homepage and documentation are required for providers opening their data, and the generator provides this and more. The Dataset Site Generator includes a template site, and complete step-by-step guides designed for non-technical users.
+
 ## Why do I need a Dataset Site?
 
 To publish open data for anyone to freely access, use and share, you must create a webpage that describes the data you are publishing. You must include relevant licensing information and documentation. You must also specify how dataset users (innovators who want to build on top of/use your data) should attribute your data. This a Dataset Site.
@@ -10,7 +14,7 @@ If you are publishing data using the Openactive specifications, you need a Datas
 
 Take a look at examples from [British Cycling](https://britishcycling-oa.github.io/) and [GoodGym](https://goodgym-oa.github.io/).
 
-## What does Dataset Site do?
+## What does a Dataset Site do?
 
 The purpose of a Dataset Site is to provide:
 
@@ -21,7 +25,7 @@ The purpose of a Dataset Site is to provide:
 - A place where the community can contribute with comments, and raise issues.
 - A mailing list to which the data users can subscribe to get updates about changes to the data format, spec and fields.
 
-## What is the Dataset Site Generator?
+## What does the Dataset Site Generator create?
 
 The Dataset Site Generator and associated guides create a minimal Dataset Site using freely available, open source tools. A generated site contains features sufficient for publishing a single dataset, which in most cases is enough for initial publishing of data relating to Openactive.
 
