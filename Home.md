@@ -31,6 +31,7 @@ A further explanation of GitHub terms to make this easier:
 - *Wiki*: You are currently looking at the Wiki inside this repository (see the "Wiki" tab at the top of the page). This wiki is a collection of pages which can be easily edited
 - *Code*: The code tab at the top of the page will show you the code in this repository, which can be edited.
 - *Issues*: The issues tab at the top of the page is a place people can leave comments about the repository.
+- *Fork*: Means "copy", as in copy-and-paste a repository. The forked repository is a copy that links back to the original.
 
 ## This all sounds great! How do I make a Dataset Site? What do I need to create?
 
