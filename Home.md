@@ -19,6 +19,10 @@ The purpose of a dataset site is to provide:
 
 The Dataset Site Generator allows the above criteria to be simply fulfilled using open source and freely available tools. The sites created contain a minimum of the above, which is enough for initial publishing of data relating to Openactive, and which can be built on top of as the organisation publishes more data.
 
+## Do I need to be really techy to do this?
+
+Not at all, there are no risks associated with just having a go using the guides in the next section. If it all goes wrong you can just delete the repository you've created and start again.
+
 ## What are the main components of a Dataset Site? What do I need to do to create them?
 
 1. A Dataset Site, which is "forked" (copied) from this one.
