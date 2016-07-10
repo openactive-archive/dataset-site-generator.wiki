@@ -1,5 +1,7 @@
 This page provides an overview of the purpose and use of a Dataset Site. It's aim is to help anyone in an organisation create a Dataset Site for their data (not just the developers).
 
+*As with all of Openactive, your feedback would be hugely appreciated. Please create an issue on the [issue tracker](https://github.com/openactive/dataset-site-generator/issues) with any feedback, or comment on the guides directly.*
+
 ## What is the Dataset Site Generator?
 
 The Dataset Site Generator allows providers to create a subsite that contains license info and other metadata. A dataset homepage and documentation are required for providers opening their data, and the generator provides this and more. The Dataset Site Generator includes a template site, and complete step-by-step guides designed for non-technical users.
