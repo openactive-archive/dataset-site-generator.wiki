@@ -28,7 +28,7 @@ The purpose of a Dataset Site is to provide:
 
 ## What does the Dataset Site Generator create?
 
-The Dataset Site Generator and associated guides create a minimal Dataset Site using freely available, open source tools. A generated site contains features sufficient for publishing a single dataset, which in most cases is enough for initial publishing of data relating to Openactive.
+The Dataset Site Generator and associated guides very quickly create a minimal Dataset Site covering all of the criteria above, using freely available, open source tools. A generated site contains features sufficient for publishing a single dataset, which in most cases is enough for initial publishing of data relating to Openactive.
 
 Additional datasets can be easily added later, please raise an issue on this repository to request a guide for this.
 
