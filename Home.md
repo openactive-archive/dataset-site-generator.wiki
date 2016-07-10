@@ -1,5 +1,9 @@
 This page provides an overview of the purpose and use of a Dataset Site.
 
+## What does a Dataset Site look like?
+
+Here's an example from [British Cycling](https://britishcycling-oa.github.io/)
+
 ## What's a Dataset Site for?
 
 The purpose of a dataset site is to provide:
