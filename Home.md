@@ -37,11 +37,14 @@ A further explanation of GitHub terms to make this easier:
 
 ## This all sounds great! How do I make a Dataset Site? What do I need to create?
 
-1. A repository containing a Dataset Site, which can be "forked" (copied) from this repository.
-  - Follow the guide [in this document](https://docs.google.com/document/d/1pM8fse2x_grSulLPzQ2J5S_iTZH2LrnWcmEA0J0xTgI/edit#heading=h.kx2h64exry6f) (from the heading "Creating a Dataset Site"), which includes screenshots. If you don't already have a GitHub account, simply start from the beginning of the document.
+1. A GitHub account and GitHub organisation for you and your organisation, respectively.
+  - Follow the guide [in this document](https://docs.google.com/document/d/1pM8fse2x_grSulLPzQ2J5S_iTZH2LrnWcmEA0J0xTgI/edit). 
 
-2. A Mailchimp mailing list
+1. A repository containing a Dataset Site, which can be "forked" (copied) from this repository.
+  - Follow the guide [in this document](https://docs.google.com/a/imin.co/document/d/1L6_YIQfQJjlmS1uXDDWGRW-EkdcBZRnxpeXLMqfDxVc).
+
+1. A Mailchimp mailing list
   - This allows dataset users to be kept up-to-date with changes. Follow the guide [in this document](https://docs.google.com/document/d/1PTFULxYIUmiyZSnzaXcai2DbjIhHDFDU_WIjtTBCFkM/edit#heading=h.b2971ylun8i4) to create one of these.
 
-3. A repository containing Documentation, which can be created new, following the examples of [others](https://github.com/britishcycling-oa/opendata).
+1. A repository containing Documentation, which can be created new, following the examples of [others](https://github.com/britishcycling-oa/opendata).
   - This providers dataset users with details of data format, spec and fields, as well as allowing them to comment and raise issues. Follow the guide [in this document](https://docs.google.com/document/d/1BPrxv1OAisFuTkschHDzvSPYWTZLMqTYjmcpcWZCVKE/edit#) to create one of these.
