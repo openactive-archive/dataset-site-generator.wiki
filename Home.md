@@ -25,7 +25,7 @@ Not at all, there are no risks associated with just having a go using the guides
 
 ## I am non-techy. What is GitHub?
 
-A further explanation of GitHub erms to make this easier:
+A further explanation of GitHub terms to make this easier:
 - *Repository*: A repository in GitHub is the name for a collection of Code, Issues, and a Wiki. The page you are looking at right now is inside a repository (this repository is called "dataset-site-generator", see the "openactive / dataset-site-generator" title at the top of the page).
 - *Organisation*: This repository is called "dataset-site-generator", and it exists inside the organisation "openactive", see the "openactive / dataset-site-generator" title at the top of the page.
 - *Wiki*: You are currently looking at the Wiki inside this repository (see the "Wiki" tab at the top of the page). This wiki is a collection of pages which can be easily edited
