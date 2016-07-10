@@ -2,7 +2,7 @@ This page provides an overview of the purpose and use of a Dataset Site.
 
 ## What does a Dataset Site look like?
 
-Take a look at example from [British Cycling](https://britishcycling-oa.github.io/) and [GoodGym](https://goodgym-oa.github.io/).
+Take a look at examples from [British Cycling](https://britishcycling-oa.github.io/) and [GoodGym](https://goodgym-oa.github.io/).
 
 ## What's a Dataset Site for?
 
