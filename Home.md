@@ -8,12 +8,12 @@ Take a look at examples from [British Cycling](https://britishcycling-oa.github.
 
 The purpose of a dataset site is to provide:
 
-- A URL that can be reference when discussing the dataset
-- A human and machine readable license associated with the data (the dataset page contains invisible code which allows it's details to be read automatically)
-- An accessible "single point of truth" pointing to the dataset's URL
-- Details ("documentation") and historical record ("changelog") relating to the format of the data, including the specifications it follows, and the data fields it contains
-- A place where the community can contribute with comments, and raise issues
-- A mailing list where the data users can subscribe to updates to the data format, spec and fields
+- A web page that can be referenced when discussing the dataset.
+- A human and machine readable license associated with the data (the Dataset Page contains invisible code which allows its details to be read automatically).
+- An accessible "single point of truth" that explains where the data can be found.
+- Details ("documentation") and historical record ("changelog") relating to the format of the data, including the specifications it follows, and the data fields it contains.
+- A place where the community can contribute with comments, and raise issues.
+- A mailing list where the data users can subscribe to get updates about changes to the data format, spec and fields.
 
 ## What is the Dataset Site Generator?
 
