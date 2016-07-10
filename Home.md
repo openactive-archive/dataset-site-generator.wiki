@@ -18,7 +18,7 @@ The Dataset Site Generator allows the above criteria to be simply fulfilled usin
 ## What are the main components of a Dataset Site? What do I need to do to create them?
 
 1. A Dataset Site repository, which is "forked" (copied) from this one.
-  - Follow the guide [in this document](https://docs.google.com/document/d/1pM8fse2x_grSulLPzQ2J5S_iTZH2LrnWcmEA0J0xTgI/edit#heading=h.kx2h64exry6f) (from the heading "Creating a Dataset Page"), which includes screenshots. If you don't already have a GitHub account, simply start from the beginning of the document.
+  - Follow the guide [in this document](https://docs.google.com/document/d/1pM8fse2x_grSulLPzQ2J5S_iTZH2LrnWcmEA0J0xTgI/edit#heading=h.kx2h64exry6f) (from the heading "Creating a Dataset Site"), which includes screenshots. If you don't already have a GitHub account, simply start from the beginning of the document.
 
 2. A Mailchimp mailing list
   - This allows dataset users to be kept up-to-date with changes. Follow the guide [in this document](https://docs.google.com/document/d/1PTFULxYIUmiyZSnzaXcai2DbjIhHDFDU_WIjtTBCFkM/edit#heading=h.b2971ylun8i4) to create one of these.
