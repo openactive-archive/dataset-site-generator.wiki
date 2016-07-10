@@ -1,4 +1,4 @@
-This page provides an overview of the purpose and use of a Dataset Site.
+This page provides an overview of the purpose and use of a Dataset Site. It's aim is to help anyone in an organisation create a Dataset Site for their data (not just the developers).
 
 ## What does a Dataset Site look like?
 
