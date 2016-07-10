@@ -1,7 +1,27 @@
-This page contains step-by-step instructions for using the Dataset Site Generator.
+This page provides an overview of the purpose and use of a Dataset Site.
 
-1. If you have not already got one, [create a GitHub account](Creating-a-GitHub-account).
+## What's a Dataset Site for?
 
-2. Click "Fork" in the top right of this page
+The purpose of a dataset site is to provide:
 
-3. Continue to follow the guide [in this document](https://docs.google.com/document/d/1pM8fse2x_grSulLPzQ2J5S_iTZH2LrnWcmEA0J0xTgI/edit#heading=h.kx2h64exry6f) (from the heading "Creating a Dataset Page"), which includes screenshots.
+- A URL that can be reference when discussing the dataset
+- A human and machine readable license associated with the data (the dataset page contains invisible code which allows it's details to be read automatically)
+- An accessible "single point of truth" pointing to the dataset's URL
+- Details ("documentation") and historical record ("changelog") relating to the format of the data, including the specifications it follows, and the data fields it contains
+- A place where the community can contribute with comments, and raise issues
+- A mailing list where the data users can subscribe to updates to the data format, spec and fields
+
+## What is the Dataset Site Generator?
+
+The Dataset Site Generator allows the above criteria to be simply fulfilled using open source and freely available tools. The sites created contain a minimum of the above, which is enough for initial publishing of data relating to Openactive, and which can be built on top of as the organisation publishes more data.
+
+## What are the main components of a Dataset Site?
+
+1. A Dataset Site repository, which is "forked" (copied) from this one.
+  - Follow the guide [in this document](https://docs.google.com/document/d/1pM8fse2x_grSulLPzQ2J5S_iTZH2LrnWcmEA0J0xTgI/edit#heading=h.kx2h64exry6f) (from the heading "Creating a Dataset Page"), which includes screenshots. If you don't already have a GitHub account, simply start from the beginning of the document.
+
+2. A Mailchimp mailing list
+  - This allows dataset users to be kept up-to-date with changes. Follow the guide [in this document](https://docs.google.com/document/d/1PTFULxYIUmiyZSnzaXcai2DbjIhHDFDU_WIjtTBCFkM/edit#heading=h.b2971ylun8i4) to create one of these.
+
+3. A Documentation Repository, which can be created new, following the examples of [others](https://github.com/britishcycling-oa/opendata).
+  - This providers dataset users with details of data format, spec and fields, as well as allowing them to comment and raise issues. Follow the guide [in this document](https://docs.google.com/document/d/1BPrxv1OAisFuTkschHDzvSPYWTZLMqTYjmcpcWZCVKE/edit#) to create one of these.
