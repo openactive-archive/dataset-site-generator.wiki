@@ -1,15 +1,21 @@
 This page provides an overview of the purpose and use of a Dataset Site. It's aim is to help anyone in an organisation create a Dataset Site for their data (not just the developers).
 
+## Why do I need a Dataset Site?
+
+If you are publishing open data, you must create a webpage that describes the data you are publishing along with the relevant licensing information and documentation. This a Dataset Site.
+
+If you are publishing data using the Openactive specifications, you need a Dataset Site.
+
 ## What does a Dataset Site look like?
 
 Take a look at examples from [British Cycling](https://britishcycling-oa.github.io/) and [GoodGym](https://goodgym-oa.github.io/).
 
-## What's a Dataset Site for?
+## What does Dataset Site do?
 
 The purpose of a Dataset Site is to provide:
 
 - A web page that can be referenced when discussing the dataset.
-- A human and machine readable license associated with the data (the Dataset Page contains invisible code which allows its details to be read automatically).
+- A human and machine readable license associated with the data (the Dataset Page contains invisible metadata which allows its details to be read automatically).
 - An accessible "single point of truth" that explains where the data can be found.
 - Details ("documentation") and historical record ("changelog") relating to the format of the data, including the specifications it follows, and the data fields it contains.
 - A place where the community can contribute with comments, and raise issues.
@@ -17,7 +23,9 @@ The purpose of a Dataset Site is to provide:
 
 ## What is the Dataset Site Generator?
 
-The Dataset Site Generator allows the above criteria to be simply fulfilled using open source and freely available tools. The sites created contain a minimum of the above, which is enough for initial publishing of data relating to Openactive, and which can be built on top of as the organisation publishes more data.
+The Dataset Site Generator and associated guides create a minimal Dataset Site using a freely available, open source tools. A generated site contains features sufficient for publishing a single dataset, which in most cases is enough for initial publishing of data relating to Openactive.
+
+Additional datasets can be easily added later, please raise an issue on this repository to request a guide for this.
 
 ## Do I need to be really techy to do this?
 
