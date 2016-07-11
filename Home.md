@@ -4,7 +4,7 @@ This page provides an overview of the purpose and use of a Dataset Site. It's ai
 
 ## What is the Dataset Site Generator?
 
-The Dataset Site Generator allows providers to create a subsite that contains license info and other metadata. A dataset homepage and documentation are required for providers opening their data, and the generator provides this and more. The Dataset Site Generator includes a template site, and complete step-by-step guides designed for non-technical users.
+The Dataset Site Generator allows providers to create a subsite that contains license info and other metadata. A dataset homepage and documentation are required for providers opening their data, and the generator provides this and more. The Dataset Site Generator includes a template Dataset Site, and complete step-by-step guides designed for non-technical users.
 
 ## What does a Dataset Site look like?
 
