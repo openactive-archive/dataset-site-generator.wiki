@@ -52,6 +52,8 @@ A further explanation of GitHub terms to make this easier:
 
 ## This all sounds great! How do I make a Dataset Site? What do I need to create?
 
+Simply follow each of the steps below:
+
 1. A GitHub account and GitHub organisation for you and your organisation, respectively.
   - If you don't already have these, follow the guide [in this document](https://docs.google.com/document/d/1pM8fse2x_grSulLPzQ2J5S_iTZH2LrnWcmEA0J0xTgI/edit). 
 
