@@ -60,5 +60,5 @@ Simply follow each of the steps below:
 1. A repository containing Documentation, which can be created new, following the examples of [others](https://github.com/britishcycling-oa/opendata).
   - This repository provides dataset users with documentation of data format, spec and fields, as well as allowing them to comment and raise issues. It also includes a historical record of changes to the data format, spec and fields (a "changelog"). Follow the guide [in this document](https://docs.google.com/document/d/1BPrxv1OAisFuTkschHDzvSPYWTZLMqTYjmcpcWZCVKE/edit#) to create one of these.
 
-1. Giving your Dataset Site a Custom Domain
+1. A Custom Domain for your Dataset Site
   - This officiates your dataset site, by linking it to your domain (e.g. data.goskyride.com). It's best to give your developers, or whoever has the password to your registrar (i.e. domain name), [this guide](https://docs.google.com/document/d/1BJ9VSsWgpbzKt6BQ8Jmol8r0aKwZ525erlT6Oh6g_wU/edit#).
