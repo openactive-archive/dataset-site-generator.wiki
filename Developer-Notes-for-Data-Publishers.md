@@ -8,11 +8,12 @@
 1. The generator initialises using the state from `metadata.json`, then generates `index.html` and `metadata.json` from the contents of the fields on the generator form and `template.html`.
 1. The user updates the fields in the generator, then copies the generated `index.html` and `metadata.json` and uses the GitHub interface to update these files in the fork.
 1. The user then uses the GitHub interface to update the `bg.jpg` (background image) and `logo.png` (logo) in `images/*`
+1. The user creates a CNAME file to make the Dataset Site available at a subdomain of the website where the data originated.
 1. "openactive-bot" will automatically keep all forks of dataset-site-generator up-to-date, if it has access to them.
 
 ## Customisation
 
-**Local config files: `index.html, metadata.json, and images/*`**
+**Local config files: `index.html, metadata.json, images/*, CNAME`**
 
 Changes to the above local config files should be made inside the main forked repo for your organisation as described above, using generator.html as an aid (generator.html can be accessed at your current GitHub Pages URL, as described above).
 
