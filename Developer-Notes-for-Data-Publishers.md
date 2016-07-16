@@ -20,7 +20,7 @@ If you spot anything that needs to be fixed or made more configurable, please fo
 
 Any customisation made outside of the local config files will be overwritten by the openactive-bot if the bot has access to the fork.
 
-# Openactive Bot
+## Openactive Bot
 
 "openactive-bot" will automatically keep all forks of the dataset-site-generator up-to-date, if it has access to them.
 
