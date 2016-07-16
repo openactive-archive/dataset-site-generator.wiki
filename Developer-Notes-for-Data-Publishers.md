@@ -18,7 +18,7 @@ Changes to the above local config files should be made inside the main forked re
 
 If you spot anything that needs to be fixed or made more configurable, please fork this repo ([dataset-site-generator](https://github.com/openactive/dataset-site-generator/)) separately and create a pull request for your change.
 
-Any customisation made outside of the local config files will be overwritten by the openactive-bot if the bot has access to the fork.
+Any customisation made outside of the local config files will be overwritten by the openactive-bot if the bot has access to the fork. Note that the openactive-bot will also regenerate index.html from metadata.json. metadata.json is the source of truth for the fork's configuration.
 
 ## Openactive Bot
 
