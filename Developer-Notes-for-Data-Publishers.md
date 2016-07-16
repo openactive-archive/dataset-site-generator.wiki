@@ -24,7 +24,7 @@ Any customisation made outside of the local config files will be overwritten by 
 
 "openactive-bot" will automatically keep all forks of the dataset-site-generator up-to-date, if it has access to them.
 
-Changes to the way the machine-readable metadata is presented in the pages (e.g. DCAT and RDF) are likely, to ensure they are as accessible as possible to various open data catalogues. Updates will also be made to ensure cross-browser compatibility.
+Changes to the way the machine-readable metadata and SEO tags are presented in the pages (e.g. DCAT and RDF) are likely, to ensure they are as accessible as possible to various open data catalogues. Updates will also be made to ensure cross-browser compatibility.
 
 Due to the above, using Openactive Bot is recommended.
 
