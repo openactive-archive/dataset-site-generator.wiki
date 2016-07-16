@@ -2,25 +2,29 @@
 
 1. This repo is forked by the user in the data publishing organisation
 1. The user renames the forked repo to the same name as the repository to activate GitHub Pages.
+1. The user gives permission to the "openactive-bot" user to have write access to their repo.
 1. The user deletes the DELETEME file to force GitHub Pages to update its hosted files
 1. The user opens  `{github-pages-url}/generator.html` in a browser.
 1. The generator initialises using the state from `metadata.json`, then generates `index.html` and `metadata.json` from the contents of the fields on the generator form and `template.html`.
 1. The user updates the fields in the generator, then copies the generated `index.html` and `metadata.json` and uses the GitHub interface to update these files in the fork.
 1. The user then uses the GitHub interface to update the `bg.jpg` (background image) and `logo.png` (logo) in `images/*`
+1. "openactive-bot" will automatically keep all forks of dataset-site-generator up-to-date, if it has access to them.
 
 ## Customisation
 
-**Customisation files: `index.html, metadata.json, and images/*`**
+**Local config files: `index.html, metadata.json, and images/*`**
 
-Changes to customisation files should be made inside the main forked repo for your organisation as described above, using generator.html as an aid (generator.html can be accessed at your current GitHub Pages URL, as described above).
+Changes to the above local config files should be made inside the main forked repo for your organisation as described above, using generator.html as an aid (generator.html can be accessed at your current GitHub Pages URL, as described above).
 
-If you spot anything that needs to be fixed or made more configurable, please fork this repo ([dataset-site-generator](https://github.com/openactive/dataset-site-generator/)) separately and create a pull request for that.
+If you spot anything that needs to be fixed or made more configurable, please fork this repo ([dataset-site-generator](https://github.com/openactive/dataset-site-generator/)) separately and create a pull request for your change.
 
-Any customisation made outside of these files and not pull-requested back upstream will need to be maintained by you.
+Any customisation made outside of the local config files will be overwritten by the openactive-bot if the bot has access to the fork.
 
-## Updating your fork
+## Updating your fork manually (openactive-bot disabled)
 
-Files other than the Customisation files are updated upstream in [dataset-site-generator](https://github.com/openactive/dataset-site-generator/). To update your organisation's fork to the latest version, complete the following steps: 
+If you do not give openactive-bot write access to your fork, you will need to keep it up-to-date manually.
+
+Files other than the local config files are frequently updated upstream in [dataset-site-generator](https://github.com/openactive/dataset-site-generator/). To update your organisation's fork to the latest version, complete the following steps: 
 
 1. Clone your fork
   ```
@@ -38,7 +42,7 @@ Files other than the Customisation files are updated upstream in [dataset-site-g
   git fetch upstream
   ```
 
-1. Pull from upstream into your local master, and deal with any merge conflicts (hopefully none if the above customisation restrictions have been respected).
+1. Pull from upstream into your local master, and deal with any merge conflicts
   ```
   git pull upstream master
   ```
