@@ -9,7 +9,6 @@
 1. The user updates the fields in the generator, then copies the generated `index.html` and `metadata.json` and uses the GitHub interface to update these files in the fork.
 1. The user then uses the GitHub interface to update the `bg.jpg` (background image) and `logo.png` (logo) in `images/*`
 1. The user creates a CNAME file to make the Dataset Site available at a subdomain of the website where the data originated.
-1. "openactive-bot" will automatically keep all forks of dataset-site-generator up-to-date, if it has access to them.
 
 ## Customisation
 
@@ -20,6 +19,15 @@ Changes to the above local config files should be made inside the main forked re
 If you spot anything that needs to be fixed or made more configurable, please fork this repo ([dataset-site-generator](https://github.com/openactive/dataset-site-generator/)) separately and create a pull request for your change.
 
 Any customisation made outside of the local config files will be overwritten by the openactive-bot if the bot has access to the fork.
+
+# Openactive Bot
+
+"openactive-bot" will automatically keep all forks of the dataset-site-generator up-to-date, if it has access to them.
+
+Changes to the way the machine-readable metadata is presented in the pages (e.g. DCAT and RDF) are likely, to ensure they are as accessible as possible to various open data catalogues. Updates will also be made to ensure cross-browser compatibility.
+
+Due to the above, using Openactive Bot is recommended.
+
 
 ## Updating your fork manually (openactive-bot disabled)
 
