@@ -1,8 +1,8 @@
 ## Technical TLDR of "Creating a Dataset Site" Guide
 
 1. This repo is forked by the user in the data publishing organisation
+1. The user gives permission to the "openactive-bot" user to have write access to their repo (in order to receive updates).
 1. The user renames the forked repo to the same name as the repository to activate GitHub Pages.
-1. The user gives permission to the "openactive-bot" user to have write access to their repo.
 1. The user deletes the DELETEME file to force GitHub Pages to update its hosted files
 1. The user opens  `{github-pages-url}/generator.html` in a browser.
 1. The generator initialises using the state from `metadata.json`, then generates `index.html` and `metadata.json` from the contents of the fields on the generator form and `template.html`.
