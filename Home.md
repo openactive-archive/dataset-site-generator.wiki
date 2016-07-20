@@ -68,3 +68,4 @@ Simply follow each of the steps below:
   - To ensure your data is discoverable, we recommend linking to this Dataset Site from both:
      - The footer of your user-facing website (e.g. "The data on this site is available as [open data](http://www.pingengland.co.uk)" on pages in www.pingengland.co.uk.
      - An open data page or blog page on your main organisation website, if different from your user-facing website (e.g. a blog or page on www.tabletennisengland.co.uk).
+     - Publicity through your networks and partners, in any newsletters, social media and as part of your existing engagement activity.
