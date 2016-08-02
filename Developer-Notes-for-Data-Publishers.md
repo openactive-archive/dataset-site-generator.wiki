@@ -1,6 +1,6 @@
 ## Are you new here?
 
-The TLDR below is the incredibly short version of the detailed guidance available in the steps at the bottom of [this page](https://github.com/openactive/dataset-site-generator/wiki). Please use the detailed guidance if you've not done this before.
+The TLDR below is the incredibly short version of the detailed guidance available in the steps at the bottom of [this page](https://github.com/openactive/dataset-site-generator/wiki). Please use the [detailed guidance](https://github.com/openactive/dataset-site-generator/wiki) if you've not done this before.
 
 ## Technical TLDR of "Creating a Dataset Site" Guide
 
