@@ -51,20 +51,20 @@ Simply follow each of the steps below:
 1. A GitHub account and GitHub organisation for you and your organisation, respectively.
   - If you don't already have these, follow the guide [in this document](https://docs.google.com/document/d/1pM8fse2x_grSulLPzQ2J5S_iTZH2LrnWcmEA0J0xTgI/edit). 
 
-1. A repository, containing a Dataset Site, which can be "forked" (copied) from this repository.
+2. A repository, containing a Dataset Site, which can be "forked" (copied) from this repository.
   - Follow the guide [in this document](https://docs.google.com/a/imin.co/document/d/1L6_YIQfQJjlmS1uXDDWGRW-EkdcBZRnxpeXLMqfDxVc).
 
-1. A Mailchimp mailing list
+3. A Mailchimp mailing list
   - This allows dataset users (innovators who want to build on top of/use your data) to be kept up-to-date with changes to your data's format, spec and fields. Follow the guide [in this document](https://docs.google.com/document/d/1PTFULxYIUmiyZSnzaXcai2DbjIhHDFDU_WIjtTBCFkM/edit#heading=h.b2971ylun8i4) to create one of these.
 
-1. A repository containing Documentation, which can be created new, following the examples of [others](https://github.com/britishcycling-oa/opendata).
+4. A repository containing Documentation, which can be created new, following the examples of [others](https://github.com/britishcycling-oa/opendata).
   - This repository provides dataset users with documentation of data format, spec and fields, as well as allowing them to comment and raise issues. It also includes a historical record of changes to the data format, spec and fields (a "changelog"). Follow the guide [in this document](https://docs.google.com/document/d/1BPrxv1OAisFuTkschHDzvSPYWTZLMqTYjmcpcWZCVKE/edit#) to create one of these.
 
-1. A Custom Domain for your Dataset Site
+5. A Custom Domain for your Dataset Site
   - This officiates your dataset site, by linking it to your domain (e.g. [data.goskyride.com](http://data.goskyride.com), [data.pingengland.co.uk](http://data.pingengland.co.uk)). It's best to give your developers, or whoever has the password to your registrar (i.e. domain name), [this guide](https://docs.google.com/document/d/1BJ9VSsWgpbzKt6BQ8Jmol8r0aKwZ525erlT6Oh6g_wU/edit#).
   - For your Dataset Site, we recommend using a subdomain of the website where the data is available to users (e.g. [data.pingengland.co.uk](http://data.pingengland.co.uk) for data from www.pingengland.co.uk, instead of using [data.tabletennisengland.co.uk](http://data.tabletennisengland.co.uk)).
 
-1. Links to your Dataset Site
+6. Links to your Dataset Site
   - To ensure your data is discoverable, we recommend linking to this Dataset Site from both:
      - The footer of your user-facing website (e.g. "The data on this site is available as [open data](http://www.pingengland.co.uk)" on pages in www.pingengland.co.uk.
      - An open data page or blog page on your main organisation website, if different from your user-facing website (e.g. a blog or page on www.tabletennisengland.co.uk).
