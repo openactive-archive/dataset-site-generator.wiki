@@ -1,4 +1,4 @@
-This page provides an overview of the purpose and use of a Dataset Site. It's aim is to help anyone in an organisation create a Dataset Site for their data (not just the developers).
+This page provides an overview of the purpose and use of a Dataset Site. Its aim is to help anyone in an organisation create a Dataset Site for their data (not just the developers).
 
 > As with all of Openactive, your feedback would be hugely appreciated. Please create an issue on the [issue tracker](https://github.com/openactive/dataset-site-generator/issues) with any feedback or if anything is unclear, or comment on the guides directly.
 
@@ -15,12 +15,12 @@ Take a look at examples from [British Cycling](https://britishcycling-oa.github.
 The purpose of a Dataset Site is to provide:
 
 - A web page that can be referenced when discussing the dataset.
-- A human and machine readable license associated with the data (the Dataset Page contains invisible metadata which allows its details to be read automatically).
+- A human and machine readable licence associated with the data (the Dataset Page contains invisible metadata which allows its details to be read automatically).
 - A human and machine readable rights statement to specify how dataset users (innovators who want to build on top of/use your data) should attribute your data.
 - An accessible "single point of truth" that explains where the data can be found.
 - Details ("documentation") and historical record ("changelog") relating to the format of the data, including the specifications it follows, and the data fields it contains.
 - A place where the community can contribute with comments, and raise issues.
-- A mailing list to which the data users can subscribe to get updates about changes to the data format, spec and fields.
+- A mailing list to which the data users can subscribe to, to get updates about changes to the data format, specifications and fields.
 
 ## What does the Dataset Site Generator create?
 
@@ -66,6 +66,6 @@ Simply follow each of the steps below:
 
 6. Links to your Dataset Site
   - To ensure your data is discoverable, we recommend linking to this Dataset Site from both:
-     - The footer of your user-facing website (e.g. "The data on this site is available as [open data](http://www.pingengland.co.uk)" on pages in www.pingengland.co.uk.
+     - The footer of your user-facing website (e.g. "The data on this site is available as [open data](http://www.pingengland.co.uk)" on pages in www.pingengland.co.uk).
      - An open data page or blog page on your main organisation website, if different from your user-facing website (e.g. a blog or page on www.tabletennisengland.co.uk).
      - Publicity through your networks and partners, in any newsletters, social media and as part of your existing engagement activity.
