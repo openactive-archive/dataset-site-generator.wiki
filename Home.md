@@ -1,6 +1,9 @@
-# Deprecation Notice
 
-This dataset site generator is now deprecated. Please follow the instructions on https://developer.openactive.io/publishing-data/dataset-sites to create a new dataset site using the template, and then remove your old GitHub repository that was previously forked from this repository.
+# THE DATASET SITE GENERATOR IS NOW DEPRECATED
+
+Please upgrade your dataset site to use the [`dataset-site-template`](https://github.com/openactive/dataset-site-template) instead, either directly or via one of the [many libraries available](https://developer.openactive.io/publishing-data/dataset-sites#net-php-and-ruby-libraries).
+
+Full instructions are available at https://developer.openactive.io/publishing-data/dataset-sites. Once you have followed these instructions **remove your old GitHub repository that was previously forked from this repository**.
 
 # Original documentation
 
